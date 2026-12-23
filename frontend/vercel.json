@@ -1,8 +1,9 @@
+
 {
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://portfolio-3h1r.onrender.com/api/health"
+      "destination": "https://portfolio-3h1r.onrender.com/api/:path*"
     },
     {
       "source": "/uploads/:path*",
